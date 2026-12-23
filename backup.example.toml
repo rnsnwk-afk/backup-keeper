@@ -1,0 +1,12 @@
+# Скопируйте в backup.toml и поправьте пути. Пути считаются от этого файла.
+
+[job.bot]
+sources = ["./data", "./.env"]
+target = "./backups"
+exclude = ["*.log", "cache"]
+
+# Сколько копий хранить: по одной за последние 7 дней, 4 недели и 6 месяцев
+[job.bot.keep]
+daily = 7
+weekly = 4
+monthly = 6

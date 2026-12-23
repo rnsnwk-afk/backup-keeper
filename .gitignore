@@ -1,0 +1,4 @@
+backup.toml
+backups/
+__pycache__/
+.venv/
